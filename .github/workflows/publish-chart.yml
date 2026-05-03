@@ -2,9 +2,10 @@ name: Publish Helm Chart
 
 on:
   push:
-    branches: [main]
+    branches: [master]
     paths:
       - "charts/**"
+      - ".github/workflows/publish-chart.yml"
 
 permissions:
   contents: write
